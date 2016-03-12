@@ -6,4 +6,4 @@ This project was created for ECE 387 Embedded Systems Design at Miami University
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=VPYjfM9HR-g
 " target="_blank"><img src="http://img.youtube.com/vi/VPYjfM9HR-g/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="500" height="500" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="500" height="400" border="20" /></a>
