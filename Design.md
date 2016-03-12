@@ -1,3 +1,19 @@
+#Embedded System
+
+The embedded system used in this project is the servo motor. The servo motors can rotate 180 degrees, and can be controlled by the Arduino Uno. Below are the specs for the servo motors:
+
+![Servo Motor](http://i.imgur.com/7gKKR9u.png)
+
+![Servo Specs](http://i.imgur.com/01RydbT.png)
+
+**Note that the servo motors use 6V, not the 4.8V listed in the sepcs**
+
+#Arduino Uno Specs
+
+Below are the specs for the Arduino Uno:
+
+![Arduino Uno Specs](http://i.imgur.com/QFcmoIt.png)
+
 #Frame Design
 
 In order to construct the Piano Arm, the instructions to Hackaday's MeArm were used. The following components are necessary for construction:
