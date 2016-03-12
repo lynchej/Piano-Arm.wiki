@@ -39,3 +39,6 @@ The design of the Piano Arm circuit is relatively simple. For this stage, you wi
 
 The circuit will look like:
 ![Circuit Design](http://i.imgur.com/zcGkEhQ.png)
+
+It is best to place the DC source in the rails on the side, and connect all of the servo motors in with connecting wires. Notice that with the servo motors, red is VCC, brown is GND, and yellow is the programmable port. This programmable port will connect with the Arduino Uno. Connect the servo motor that will control the claw to port 6 on the arduino, the motor for the right arm to port 9 on the arduino, the motor for the left arm to port 10, and the motor for the base to port 11.
+
