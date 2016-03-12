@@ -24,6 +24,7 @@ After following the instructions in the above manual, the MeArm should look like
 The MeArm Kit is necessary as it is the frame of the Piano Arm. The Arduino Uno produces an output voltage of 5V, however for this project, I chose to use 6V as this would increase the speed and torque with which the Piano Arm could turn. To adjust for this, a battery pack of four AA batteries (6V) was used. 
 
 In order for the MeArm to be able to play the piano, it is necessary to increase the weight of the claw. I used some spare change to do this, but any weight (like washers) can be used. After adding the extra weight, your Piano Arm will look like this:
+
 ![Piano Arm](http://i.imgur.com/HIA9WSU.jpg?3)
 
 
