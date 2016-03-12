@@ -14,3 +14,5 @@ In order to construct the Piano Arm, the instructions to Hackaday's MeArm were u
 * Arduino Uno
 * Wires
 * Breadboard
+
+To construct the frame, follow [the instructions](http://mearm.io/guides/%5bv1.0%5dMeArm%20v1.0%20Manual%20for%20Arduino.pdf) from Hackaday.
