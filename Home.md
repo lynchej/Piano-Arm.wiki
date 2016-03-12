@@ -9,8 +9,8 @@ This project was created for ECE 387 Embedded Systems Design at Miami University
 
 In order to construct the Piano Arm, the instructions to Hackaday's MeArm were used. The following components are necessary for construction:
 
-    *[MeArm Kit](http://store.hackaday.com/products/mearm-pocket-sized-robot-arm)
-    *DC Power Source
-    *Arduino Uno
-    *Wires
-    *Breadboard
+1.[MeArm Kit](http://store.hackaday.com/products/mearm-pocket-sized-robot-arm)
+2.DC Power Source
+3.Arduino Uno
+4.Wires
+5.Breadboard
