@@ -1,8 +1,10 @@
 #Introduction to Code
 
 For this project, the Arduino IDE will be used. To produce the Piano Arm, we will use multiple different functions. Before writing any code, it is important to understand the function that will be used. 
+
 **Be sure to read the notes below to understand what each function does.**
 
+Remember that delay is set in milliseconds, so delay(1000) will set a delay of one second. The delays used in this code were intentionally long so as to make each movement distinct. 
 
 #Code
 The first thing to do is load the servo library. This can be done by typing:
