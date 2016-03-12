@@ -4,4 +4,4 @@ The Piano Arm is an autonomous piano playing robot. Using the MeArm kit from Hac
 
 This project was created for ECE 387 Embedded Systems Design at Miami University.
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/?v=VPYjfM9HR-g0.jpg)](https://www.youtube.com/watch?v=VPYjfM9HR-g)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/?VPYjfM9HR-g0.jpg)](https://www.youtube.com/watch?v=VPYjfM9HR-g)
