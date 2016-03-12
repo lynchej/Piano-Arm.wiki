@@ -4,4 +4,5 @@ Project Proposal: This project is using the MeArm from Hackaday. For my midterm,
 
 ============================================================================================================================
 
-#Procedure
+#Design
+
