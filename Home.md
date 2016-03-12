@@ -19,6 +19,7 @@ In order to construct the Piano Arm, the instructions to Hackaday's MeArm were u
 To construct the frame, follow [the instructions](http://mearm.io/guides/%5bv1.0%5dMeArm%20v1.0%20Manual%20for%20Arduino.pdf) from Hackaday.
 
 After following the instructions in the above manual, the MeArm should look like: 
+
 ![MeArm](http://cdn.shopify.com/s/files/1/0187/3430/products/Blue_on_White_Chess_Close_Crop_3000_large.jpg?v=1450283155)
 
 The MeArm Kit is necessary as it is the frame of the Piano Arm. The Arduino Uno produces an output voltage of 5V, however for this project, I chose to use 6V as this would increase the speed and torque with which the Piano Arm could turn. To adjust for this, a battery pack of four AA batteries (6V) was used. 
